@@ -1,0 +1,198 @@
+{
+  "desktopFlows": [
+    {
+      "building": "eiffel",
+      "returnUrl": "http://127.0.0.1:4351/#eiffel"
+    },
+    {
+      "building": "montmartre",
+      "returnUrl": "http://127.0.0.1:4351/#montmartre"
+    },
+    {
+      "building": "arc",
+      "returnUrl": "http://127.0.0.1:4351/#arc"
+    },
+    {
+      "building": "versailles",
+      "returnUrl": "http://127.0.0.1:4351/#versailles"
+    }
+  ],
+  "motion": [
+    {
+      "scene": "eiffel-inside",
+      "moving": true
+    },
+    {
+      "scene": "montmartre-inside",
+      "moving": true
+    },
+    {
+      "scene": "arc-inside",
+      "moving": true
+    },
+    {
+      "scene": "versailles-inside",
+      "moving": true
+    }
+  ],
+  "mobile": [
+    {
+      "building": "eiffel",
+      "cue": {
+        "height": 44,
+        "width": 72.57028198242188
+      },
+      "focusedHeading": true,
+      "heading": "Within the ironwork",
+      "overflow": false,
+      "scene": "eiffel-inside"
+    },
+    {
+      "building": "montmartre",
+      "cue": {
+        "height": 44,
+        "width": 72.5703125
+      },
+      "focusedHeading": true,
+      "heading": "Inside Sacré-Cœur",
+      "overflow": false,
+      "scene": "montmartre-inside"
+    },
+    {
+      "building": "arc",
+      "cue": {
+        "height": 43.999969482421875,
+        "width": 72.5703125
+      },
+      "focusedHeading": true,
+      "heading": "Inside the arch",
+      "overflow": false,
+      "scene": "arc-inside"
+    },
+    {
+      "building": "versailles",
+      "cue": {
+        "height": 44,
+        "width": 72.57037353515625
+      },
+      "focusedHeading": true,
+      "heading": "The Hall of Mirrors",
+      "overflow": false,
+      "scene": "versailles-inside"
+    }
+  ],
+  "keyboard": [
+    {
+      "focusedHeading": true,
+      "motionControlDisabled": true,
+      "paused": "paused",
+      "scene": "eiffel-inside"
+    },
+    {
+      "focusedHeading": true,
+      "motionControlDisabled": true,
+      "paused": "paused",
+      "scene": "montmartre-inside"
+    },
+    {
+      "focusedHeading": true,
+      "motionControlDisabled": true,
+      "paused": "paused",
+      "scene": "arc-inside"
+    },
+    {
+      "focusedHeading": true,
+      "motionControlDisabled": true,
+      "paused": "paused",
+      "scene": "versailles-inside"
+    }
+  ],
+  "louvre": {
+    "heading": "The painting gallery",
+    "path": [
+      "Paris Travel Overview",
+      "The Louvre",
+      "Inside the Louvre",
+      "Painting gallery"
+    ],
+    "scene": "louvre-gallery"
+  },
+  "historyBack": "http://127.0.0.1:4351/?motion=reduce#versailles",
+  "pause": {
+    "before": [
+      {
+        "x": 890.16015625,
+        "y": 572.2509765625
+      },
+      {
+        "x": 1079.873779296875,
+        "y": 548.2569580078125
+      },
+      {
+        "x": 1014.2747802734376,
+        "y": 535.26318359375
+      }
+    ],
+    "after": [
+      {
+        "x": 890.16015625,
+        "y": 572.2509765625
+      },
+      {
+        "x": 1079.873779296875,
+        "y": 548.2569580078125
+      },
+      {
+        "x": 1014.2747802734376,
+        "y": 535.26318359375
+      }
+    ],
+    "stable": true
+  },
+  "reducedMotion": {
+    "before": [
+      {
+        "x": 177.10867309570312,
+        "y": 368.1193237304687
+      },
+      {
+        "x": 304.0711364746094,
+        "y": 360.7552795410156
+      },
+      {
+        "x": 250.57669067382812,
+        "y": 347.9376220703125
+      }
+    ],
+    "after": [
+      {
+        "x": 177.10867309570312,
+        "y": 368.1193237304687
+      },
+      {
+        "x": 304.0711364746094,
+        "y": 360.7552795410156
+      },
+      {
+        "x": 250.57669067382812,
+        "y": 347.9376220703125
+      }
+    ],
+    "stable": true
+  },
+  "cancelledEntry": {
+    "observed": true,
+    "scene": "paris",
+    "busy": false,
+    "inert": false
+  },
+  "notreDame": {
+    "observed": true,
+    "finalScene": "towers",
+    "formPresent": true,
+    "adults": 3,
+    "youth": 2,
+    "total": "€48",
+    "resubmitted": false
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "building": "eiffel",
+    "cue": {
+      "height": 44,
+      "width": 72.57028198242188
+    },
+    "focusedHeading": true,
+    "heading": "Within the ironwork",
+    "overflow": false,
+    "scene": "eiffel-inside"
+  },
+  {
+    "building": "montmartre",
+    "cue": {
+      "height": 44,
+      "width": 72.5703125
+    },
+    "focusedHeading": true,
+    "heading": "Inside Sacré-Cœur",
+    "overflow": false,
+    "scene": "montmartre-inside"
+  },
+  {
+    "building": "arc",
+    "cue": {
+      "height": 43.999969482421875,
+      "width": 72.5703125
+    },
+    "focusedHeading": true,
+    "heading": "Inside the arch",
+    "overflow": false,
+    "scene": "arc-inside"
+  },
+  {
+    "building": "versailles",
+    "cue": {
+      "height": 44,
+      "width": 72.57037353515625
+    },
+    "focusedHeading": true,
+    "heading": "The Hall of Mirrors",
+    "overflow": false,
+    "scene": "versailles-inside"
+  }
+]

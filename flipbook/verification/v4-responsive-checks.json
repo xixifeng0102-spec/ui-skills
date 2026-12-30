@@ -1,0 +1,578 @@
+[
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "paris",
+    "width": 320
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "notre-dame",
+    "width": 320
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "inside",
+    "width": 320
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "towers",
+    "width": 320
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "itinerary",
+    "width": 320
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "louvre",
+    "width": 320
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "eiffel",
+    "width": 320
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "montmartre",
+    "width": 320
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "arc",
+    "width": 320
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "versailles",
+    "width": 320
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "louvre-inside",
+    "width": 320
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "louvre-gallery",
+    "width": 320
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "eiffel-inside",
+    "width": 320
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "montmartre-inside",
+    "width": 320
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "arc-inside",
+    "width": 320
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "versailles-inside",
+    "width": 320
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "paris",
+    "width": 768
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "notre-dame",
+    "width": 768
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "inside",
+    "width": 768
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "towers",
+    "width": 768
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "itinerary",
+    "width": 768
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "louvre",
+    "width": 768
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "eiffel",
+    "width": 768
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "montmartre",
+    "width": 768
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "arc",
+    "width": 768
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "versailles",
+    "width": 768
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "louvre-inside",
+    "width": 768
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "louvre-gallery",
+    "width": 768
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "eiffel-inside",
+    "width": 768
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "montmartre-inside",
+    "width": 768
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "arc-inside",
+    "width": 768
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "versailles-inside",
+    "width": 768
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "paris",
+    "width": 1024
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "notre-dame",
+    "width": 1024
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "inside",
+    "width": 1024
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "towers",
+    "width": 1024
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "itinerary",
+    "width": 1024
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "louvre",
+    "width": 1024
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "eiffel",
+    "width": 1024
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "montmartre",
+    "width": 1024
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "arc",
+    "width": 1024
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "versailles",
+    "width": 1024
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "louvre-inside",
+    "width": 1024
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "louvre-gallery",
+    "width": 1024
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "eiffel-inside",
+    "width": 1024
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "montmartre-inside",
+    "width": 1024
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "arc-inside",
+    "width": 1024
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "versailles-inside",
+    "width": 1024
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "paris",
+    "width": 1512
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "notre-dame",
+    "width": 1512
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "inside",
+    "width": 1512
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "towers",
+    "width": 1512
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "itinerary",
+    "width": 1512
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "louvre",
+    "width": 1512
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "eiffel",
+    "width": 1512
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "montmartre",
+    "width": 1512
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "arc",
+    "width": 1512
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "versailles",
+    "width": 1512
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "louvre-inside",
+    "width": 1512
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "louvre-gallery",
+    "width": 1512
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "eiffel-inside",
+    "width": 1512
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "montmartre-inside",
+    "width": 1512
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "arc-inside",
+    "width": 1512
+  },
+  {
+    "busy": "false",
+    "headingVisible": true,
+    "imageLoaded": true,
+    "overflow": false,
+    "panelFits": true,
+    "scene": "versailles-inside",
+    "width": 1512
+  }
+]

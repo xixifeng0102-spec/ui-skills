@@ -1,0 +1,12 @@
+{
+  "name": "flipbook-place-template",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "check": "node --check app.js && node --check actors.js && node --check camera.js && node --check model.js && node --check server.mjs && node verify.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

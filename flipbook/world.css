@@ -1,0 +1,402 @@
+/* 插画、活动图层与建筑入口共享一个镜头，不依赖 3D 引擎。 */
+.artwork {
+  z-index: 0;
+}
+
+.scene > :not(.artwork) {
+  z-index: 2;
+}
+
+.world-camera {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform-origin: 0 0;
+  overflow: hidden;
+}
+
+.scene .world-camera .scene-image {
+  width: 100.4%;
+  height: 112.65%;
+  left: -.2%;
+  top: -12.2%;
+  object-fit: fill;
+}
+
+.hero-copy.paper,
+.hero-caption.paper,
+.hero-footnote.paper {
+  background: transparent;
+}
+
+.hero-caption {
+  width: 15%;
+  font-size: 1.08cqw;
+  line-height: 1.35;
+}
+
+.hero-footnote {
+  font-size: 1.05cqw;
+  line-height: 1.3;
+}
+
+.building-portal {
+  display: block;
+  position: absolute;
+  z-index: 3;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+  transition: background .18s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.building-portal:hover {
+  background: #fff3bf25;
+}
+
+.building-portal:focus-visible {
+  background: #b7d0b66b;
+  outline: 3px solid #4e6757;
+  outline-offset: -3px;
+}
+
+.building-portal::after {
+  content: '↗';
+  position: absolute;
+  left: 50%;
+  top: 60%;
+  width: 2.5cqw;
+  height: 2.5cqw;
+  display: grid;
+  place-items: center;
+  border: 1px solid #777f69;
+  border-radius: 50%;
+  background: #f9f6e9ee;
+  color: #344738;
+  font: 1.4cqw var(--sans);
+  opacity: 0;
+  transform: translate(-50%, -50%);
+  transition: opacity .18s;
+}
+
+.building-portal:hover::after,
+.building-portal:focus-visible::after {
+  opacity: 1;
+}
+
+.world-hint {
+  position: absolute;
+  z-index: 5;
+  transform: translateX(-50%);
+  padding: 8px 12px;
+  border: 1px solid #a4aa95;
+  border-radius: 4px;
+  background: #faf7edee;
+  color: #374234;
+  font-size: clamp(11px, 1cqw, 14px);
+  white-space: nowrap;
+  box-shadow: 0 3px 12px #3f493415;
+  pointer-events: none;
+}
+
+.ambient-world {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.ambient-actor {
+  transform: translate(var(--still-x), var(--still-y));
+  animation: city-travel var(--travel-time) linear var(--travel-delay) infinite;
+}
+
+@keyframes city-travel {
+  0% { transform: translate(var(--from-x), var(--from-y)); opacity: 0; }
+  8% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translate(var(--to-x), var(--to-y)); opacity: 0; }
+}
+
+.person-body {
+  animation: walking-bob var(--stride) ease-in-out infinite alternate;
+}
+
+.walking-leg,
+.walking-arm {
+  transform-box: fill-box;
+  transform-origin: 50% 0;
+  animation: walking-step var(--stride) ease-in-out infinite alternate;
+  animation-delay: var(--travel-delay);
+}
+
+.leg-right {
+  animation-direction: alternate-reverse;
+}
+
+.walking-arm {
+  animation-name: walking-arms;
+}
+
+@keyframes walking-step {
+  from { transform: rotate(-16deg); }
+  to { transform: rotate(16deg); }
+}
+
+@keyframes walking-arms {
+  from { transform: rotate(-5deg); }
+  to { transform: rotate(5deg); }
+}
+
+@keyframes walking-bob {
+  from { transform: translateY(0); }
+  to { transform: translateY(-.65px); }
+}
+
+.boat-wake {
+  animation: water-ripple 2s ease-in-out infinite alternate;
+}
+
+@keyframes water-ripple {
+  from { opacity: .35; }
+  to { opacity: 1; }
+}
+
+html[data-city-motion='paused'] .ambient-world *,
+.is-travelling .ambient-world * {
+  animation-play-state: paused !important;
+}
+
+.is-travelling .world-camera {
+  will-change: transform;
+}
+
+.is-travelling .building-portal {
+  pointer-events: none;
+  background: transparent;
+}
+
+.image-failed .ambient-world,
+.image-failed .building-portal {
+  display: none;
+}
+
+.image-failed .image-error {
+  z-index: 6;
+}
+
+.continue svg {
+  display: block;
+  width: 65%;
+  height: 65%;
+  margin: auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+.journey-controls {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.motion-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+}
+
+.motion-symbol {
+  width: 12px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.closeup-copy {
+  position: absolute;
+  left: 3.5%;
+  top: 8%;
+  width: 24%;
+  padding: 1.65cqw;
+  border: 1px solid #bebdaf;
+  border-radius: 2px;
+  box-shadow: 0 2px 6px #6d715510;
+  background: #f4f1e6;
+}
+
+.scene-closeup .artwork {
+  background: #f6f7ed;
+}
+
+.closeup-eyebrow {
+  font-size: .8cqw;
+  letter-spacing: .07em;
+  color: #7f8371;
+  margin-bottom: 1.8cqw;
+}
+
+.closeup-copy h1 {
+  font-size: 3.25cqw;
+  line-height: 1.03;
+  font-weight: 600;
+  margin-bottom: 1.2cqw;
+}
+
+.closeup-subtitle {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.2cqw;
+  line-height: 1.4;
+  color: #777b69;
+}
+
+.closeup-rule {
+  width: 3cqw;
+  border-top: 1px solid #9ca28b;
+  margin: 1.5cqw 0;
+}
+
+.closeup-description {
+  font-size: 1.08cqw;
+  line-height: 1.6;
+}
+
+.closeup-official {
+  display: inline-block;
+  margin-top: 1.5cqw;
+  font-size: .95cqw;
+  text-underline-offset: 4px;
+  color: #566a53;
+}
+
+.closeup-return {
+  display: block;
+  margin-top: 2.8cqw;
+  font-size: .95cqw;
+}
+
+.interior-action {
+  margin-top: 1.5cqw;
+  font-size: 1.05cqw;
+  line-height: 1.35;
+  text-align: left;
+}
+
+.entry-invitation,
+.interior-caption {
+  margin-top: .8cqw;
+  color: #858574;
+  font-size: .8cqw;
+  line-height: 1.5;
+}
+
+.interior-caption {
+  padding-top: 1.4cqw;
+  border-top: 1px solid #d6d3c5;
+  margin-top: 1.6cqw;
+}
+
+.scene-interior .artwork {
+  background: #faf9ef;
+}
+
+/* 新绘制的内部画面没有浏览器栏，直接使用完整图片。 */
+.scene-interior .world-camera .scene-image {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.interior-copy {
+  background: #f7f4e9;
+}
+
+.scene-louvre-gallery .person-body,
+.scene-eiffel-inside .person-body,
+.scene-montmartre-inside .person-body,
+.scene-versailles-inside .person-body {
+  stroke-width: .85;
+  stroke: #68685b;
+}
+
+.portal-cue {
+  position: absolute;
+  z-index: 4;
+  min-height: 38px;
+  padding: 7px 13px;
+  border: 1px solid #69745b;
+  border-radius: 24px;
+  color: #faf7eb;
+  background: #465440;
+  box-shadow: 0 2px 7px #29321c24;
+  font-size: 12px;
+  white-space: nowrap;
+  transform: translate(-50%, -50%) scale(calc(1 / var(--portal-scale)));
+  cursor: zoom-in;
+}
+
+.portal-cue:hover { background: #627455; }
+.portal-cue:focus-visible { outline: 3px solid #bba36c; outline-offset: 3px; }
+.is-travelling .portal-cue { opacity: 0; pointer-events: none; }
+.image-failed .portal-cue { display: none; }
+
+@media (max-width: 900px) {
+  .scene-paris .artwork { aspect-ratio: 1.02; }
+
+  .scene .world-camera {
+    inset: auto;
+    top: 0;
+    left: -73%;
+    width: 175%;
+    height: auto;
+    aspect-ratio: 1716 / 966;
+  }
+
+  .scene-notre-dame .world-camera { width: 160%; left: -58%; }
+  .scene-inside .world-camera { width: 140%; left: -40%; }
+  .scene-towers .world-camera { width: 145%; left: -2%; }
+  .scene-itinerary .world-camera { width: 220%; left: -120%; }
+  .scene-closeup .world-camera { width: 100%; left: 0; }
+  .scene-interior .artwork { aspect-ratio: 1.12; }
+  .scene-interior .world-camera { width: 160%; left: -50%; aspect-ratio: 1672 / 941; }
+
+  .building-portal::after {
+    width: 28px;
+    height: 28px;
+    font-size: 17px;
+  }
+
+  .closeup-copy {
+    position: static;
+    order: 1;
+    width: auto;
+    padding: 26px 24px 24px;
+    border: 0;
+    box-shadow: none;
+  }
+
+  .closeup-eyebrow { font-size: 11px; margin-bottom: 16px; }
+  .closeup-copy h1 { font-size: 34px; margin-bottom: 14px; }
+  .closeup-subtitle { font-size: 17px; }
+  .closeup-rule { width: 36px; margin: 18px 0; }
+  .closeup-description { font-size: 14px; }
+  .closeup-official { font-size: 13px; margin-top: 16px; min-height: 44px; }
+  .closeup-return { font-size: 13px; margin-top: 10px; min-height: 44px; }
+  .interior-action { font-size: 13px; margin-top: 18px; min-height: 44px; }
+  .entry-invitation, .interior-caption { font-size: 11px; margin-top: 10px; }
+  .interior-caption { margin-top: 16px; padding-top: 16px; }
+  .portal-cue { min-height: 44px; }
+
+  .journey-footer { flex-wrap: wrap; }
+  .journey-footer > p { order: 2; flex-basis: 100%; max-width: none; }
+  .journey-controls { gap: 20px; margin-left: auto; }
+  .motion-toggle { min-height: 44px; }
+}

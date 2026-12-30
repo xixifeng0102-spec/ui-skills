@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flipbook 地点探索网页"
+  short_description: "用地点生成统一插画主题、活动人物和建筑内外探索的网页，并完成逐层交互验收"
+  default_prompt: "使用 $flipbook-place，为杭州制作可运行的插画探索网页，保持统一主题和同系列小人，并支持点击建筑进入内部。"

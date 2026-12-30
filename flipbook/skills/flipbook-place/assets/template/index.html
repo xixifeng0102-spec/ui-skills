@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#f6f0e5">
+    <meta name="description" content="An illustrated place, one building at a time.">
+    <title>An illustrated journey</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./motion.css">
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header class="masthead"><a id="brand" href="#">An illustrated journey</a></header>
+    <main class="page">
+      <div class="browser-frame">
+        <header class="browser-bar">
+          <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="address-bar"><nav id="breadcrumbs" aria-label="Exploration path"></nav><span id="level-label"></span><button id="home" aria-label="Overview">⌂</button></div>
+        </header>
+        <div id="stage" class="stage" aria-busy="false"></div>
+      </div>
+      <footer class="journey-footer"><button id="back" disabled>← Back</button><p id="hint"></p><div class="journey-controls"><button id="motion" aria-pressed="false">Pause</button><button id="restart">Start again ↺</button></div></footer>
+      <p id="note" class="study-note"></p>
+    </main>
+    <div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
+    <noscript>Enable JavaScript to explore this illustrated journey.</noscript>
+  </body>
+</html>

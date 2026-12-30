@@ -1,0 +1,336 @@
+{
+  "id": "paper-town-example",
+  "lang": "zh-CN",
+  "title": "纸上小镇 · 一次插画漫游",
+  "description": "独立的虚构场景，用于验证地点探索模板。",
+  "root": "town",
+  "note": "虚构示例 · 更换地点需要新的插画与空间资料。",
+  "ui": {
+    "home": "返回总览",
+    "back": "← 返回",
+    "restart": "重新开始 ↺",
+    "pause": "暂停小城",
+    "resume": "继续活动",
+    "off": "动态效果已关闭",
+    "enter": "进入",
+    "source": "查看官方介绍",
+    "path": "探索路径",
+    "failed": "插画暂时加载失败。",
+    "retry": "重试",
+    "overview": "点击建筑开始探索",
+    "closeup": "靠近一点",
+    "interior": "建筑内部"
+  },
+  "worlds": {
+    "town": {
+      "image": "assets/scenes/sample-town.jpg",
+      "width": 1672,
+      "height": 941,
+      "alt": "虚构河畔小镇中的美术馆、广场与水岸。",
+      "actors": [
+        {
+          "kind": "person",
+          "to": [
+            1120,
+            593
+          ],
+          "size": 1.5,
+          "duration": 26,
+          "delay": -8,
+          "color": "#788473",
+          "from": [
+            900,
+            630
+          ]
+        },
+        {
+          "kind": "person",
+          "to": [
+            1100,
+            665
+          ],
+          "size": 1.4,
+          "duration": 28,
+          "delay": -14,
+          "color": "#9d8067",
+          "from": [
+            1210,
+            620
+          ]
+        },
+        {
+          "kind": "car",
+          "to": [
+            1350,
+            641
+          ],
+          "size": 1,
+          "duration": 22,
+          "delay": -5,
+          "color": "#a6afa0",
+          "from": [
+            970,
+            753
+          ]
+        },
+        {
+          "kind": "boat",
+          "to": [
+            1490,
+            852
+          ],
+          "size": 1.2,
+          "duration": 33,
+          "delay": -18,
+          "color": "#a79977",
+          "from": [
+            1300,
+            904
+          ]
+        }
+      ]
+    },
+    "museum": {
+      "image": "assets/scenes/sample-museum.jpg",
+      "width": 1672,
+      "height": 941,
+      "alt": "虚构美术馆的开放剖面，楼下门厅与楼上绘画展室。",
+      "actors": [
+        {
+          "kind": "person",
+          "to": [
+            1150,
+            710
+          ],
+          "size": 2.4,
+          "duration": 26,
+          "delay": -8,
+          "color": "#788473",
+          "from": [
+            1000,
+            800
+          ]
+        },
+        {
+          "kind": "person",
+          "to": [
+            1140,
+            750
+          ],
+          "size": 2.2,
+          "duration": 29,
+          "delay": -16,
+          "color": "#9d8067",
+          "from": [
+            1250,
+            690
+          ]
+        }
+      ]
+    },
+    "gallery": {
+      "image": "assets/scenes/sample-gallery.jpg",
+      "width": 1672,
+      "height": 941,
+      "alt": "虚构美术馆内的绘画展厅，木地板、拱窗与风景画。",
+      "actors": []
+    }
+  },
+  "scenes": [
+    {
+      "id": "town",
+      "kind": "overview",
+      "parent": null,
+      "world": "town",
+      "label": "纸上小镇",
+      "title": "沿着画面，走进一座小镇。",
+      "eyebrow": "插画探索 · 结构示例",
+      "subtitle": "A little world, a closer look.",
+      "description": "点击河岸边的美术馆，看看建筑里面。这里是虚构场景，用来展示同一套主题与逐层探索。",
+      "hint": "点图中的建筑，或使用文字入口。",
+      "mobileView": {
+        "x": 0.7,
+        "y": 0.51,
+        "scale": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5
+      },
+      "portals": [
+        {
+          "target": "museum",
+          "label": "探索河畔美术馆",
+          "focus": [
+            0.71,
+            0.43
+          ],
+          "marker": [
+            0.7,
+            0.54
+          ],
+          "polygon": [
+            [
+              0.48,
+              0.39
+            ],
+            [
+              0.55,
+              0.23
+            ],
+            [
+              0.72,
+              0.2
+            ],
+            [
+              0.96,
+              0.35
+            ],
+            [
+              0.96,
+              0.62
+            ],
+            [
+              0.5,
+              0.6
+            ]
+          ],
+          "scale": 2.7,
+          "cue": "进入"
+        }
+      ]
+    },
+    {
+      "id": "museum",
+      "kind": "closeup",
+      "parent": "town",
+      "world": "town",
+      "label": "河畔美术馆",
+      "title": "在河岸，停一会儿。",
+      "eyebrow": "建筑近景",
+      "subtitle": "The riverside museum",
+      "description": "沿着宽阔的石阶走到拱门前，再进入门厅。镜头、人物与可点击区域一起移动。",
+      "hint": "点击美术馆入口，继续走进内部。",
+      "view": {
+        "x": 0.71,
+        "y": 0.43,
+        "scale": 1.5
+      },
+      "portals": [
+        {
+          "target": "museum-inside",
+          "label": "走进美术馆",
+          "focus": [
+            0.71,
+            0.47
+          ],
+          "marker": [
+            0.7,
+            0.54
+          ],
+          "polygon": [
+            [
+              0.48,
+              0.39
+            ],
+            [
+              0.55,
+              0.23
+            ],
+            [
+              0.72,
+              0.2
+            ],
+            [
+              0.96,
+              0.35
+            ],
+            [
+              0.96,
+              0.62
+            ],
+            [
+              0.5,
+              0.6
+            ]
+          ],
+          "scale": 2.8,
+          "cue": "进入"
+        }
+      ]
+    },
+    {
+      "id": "museum-inside",
+      "kind": "interior",
+      "parent": "museum",
+      "world": "museum",
+      "label": "美术馆内部",
+      "title": "另一段故事，藏在门后。",
+      "eyebrow": "室内剖面",
+      "subtitle": "A room within the building",
+      "description": "门厅、楼梯和绘画展室连成一条探索路线。点击楼上的展室，还可以再深入一层。",
+      "caption": "虚构空间的插画演绎。",
+      "hint": "点击楼上的展室，进入绘画展厅。",
+      "mobileView": {
+        "x": 0.73,
+        "y": 0.55,
+        "scale": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5
+      },
+      "portals": [
+        {
+          "target": "gallery",
+          "label": "进入绘画展厅",
+          "focus": [
+            0.83,
+            0.34
+          ],
+          "marker": [
+            0.8,
+            0.41
+          ],
+          "polygon": [
+            [
+              0.7,
+              0.17
+            ],
+            [
+              0.99,
+              0.18
+            ],
+            [
+              0.99,
+              0.45
+            ],
+            [
+              0.7,
+              0.48
+            ]
+          ],
+          "scale": 2,
+          "cue": "展厅"
+        }
+      ]
+    },
+    {
+      "id": "gallery",
+      "kind": "interior",
+      "parent": "museum-inside",
+      "world": "gallery",
+      "label": "绘画展厅",
+      "title": "让脚步，慢下来。",
+      "eyebrow": "一间小展厅",
+      "subtitle": "Light, paintings & quiet footsteps",
+      "description": "沿着木地板看向拱窗，让画作、空间与柔和的日光成为这一刻的主角。",
+      "caption": "虚构场景；画作不代表任何真实馆藏。",
+      "hint": "静静看一会儿画，再沿路径逐层返回。",
+      "mobileView": {
+        "x": 0.73,
+        "y": 0.58,
+        "scale": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5
+      },
+      "portals": []
+    }
+  ]
+}
